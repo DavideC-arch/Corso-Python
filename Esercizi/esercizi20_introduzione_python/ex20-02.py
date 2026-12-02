@@ -1,0 +1,6 @@
+ore = input(f"Inserisci le ore: ")
+tariff = input(f"Inserisci la tariffa ")
+ore = int(ore)
+tariff = float(tariff)
+lordo = float(ore * tariff)
+print("Paga lorda: " + str(lordo))

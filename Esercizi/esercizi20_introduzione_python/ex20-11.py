@@ -1,0 +1,10 @@
+num = int(input("Inserire valore: "))
+
+print(f"{"Positivo":<30} {num > 0}")
+print(f"{"Negativo":<30} {num < 0}")
+print(f"{"0":<30} {num == 0}")
+print(f"{"Pari":<30} {num%2 == 0}")
+print(f"{"Dispari":<30} {num%2 > 0}")
+print(f"{"Valore assoluto":<30} {abs(num)}")
+print(f"{"Quadrato":<30} {num**2}")
+print(f"{"Radice di valore assoluto":<30} {abs(num)**0.5}")

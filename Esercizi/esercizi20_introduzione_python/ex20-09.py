@@ -1,0 +1,10 @@
+val1 = int(input("Inserire primo numero "))
+val2 = int(input("Inserire secondo numero "))
+
+print("Somma =", val1+val2 )
+print("Differenza =", val1-val2)
+print("Prodotto =", val1*val2)
+print("Divisione =", val1/val2)
+print("Divisione intera =", val1//val2)
+print("Resto da divisione  =", val1%val2)
+print("Potenza =", val1**val2) 

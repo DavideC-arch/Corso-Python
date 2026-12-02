@@ -1,0 +1,15 @@
+prod1 = input("Inserire prodotto: ")
+cost1 = float(input("Inserire prezzo: "))
+prod2 = input("Inserire prodotto: ")
+cost2 = float(input("Inserire prezzo: "))
+prod3 = input("Inserire prodotto: ")
+cost3 = float(input("Inserire prezzo: "))
+tot = float(cost1+cost2+cost3)
+
+print(f"{"="*9} {"SCONTRINO"} {"="*9}")
+print(f"{prod1:<20}{cost1:>8.2f}")
+print(f"{prod2:<20}{cost2:>8.2f}")
+print(f"{prod3:<20}{cost3:>8.2f}")
+print("-"*29)
+print(f"{"TOTALE":<20}{tot:>8.2f}")
+
